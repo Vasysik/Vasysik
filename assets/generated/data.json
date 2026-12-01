@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T08:27:02.413Z",
+  "generatedAt": "2026-12-01T02:10:08.353Z",
   "year": 2026,
   "range": {
-    "from": "2025-11-30T08:27:02.000Z",
-    "to": "2026-11-30T08:27:02.413Z"
+    "from": "2025-12-01T02:10:08.000Z",
+    "to": "2026-12-01T02:10:08.353Z"
   },
   "user": {
     "login": "Vasysik",
@@ -13,23 +13,17 @@
     "followers": 115
   },
   "totals": {
-    "contributions": 637,
-    "commits": 473,
+    "contributions": 683,
+    "commits": 476,
     "pullRequests": 29,
     "issues": 12,
     "reviews": 2,
-    "restricted": 102,
+    "restricted": 145,
     "stars": 44,
     "forks": 37
   },
-  "divergence": "0.742140",
+  "divergence": "0.550521",
   "calendar": [
-    {
-      "date": "2025-11-30",
-      "contributionCount": 0,
-      "weekday": 0,
-      "weekIndex": 0
-    },
     {
       "date": "2025-12-01",
       "contributionCount": 0,
@@ -2216,8 +2210,14 @@
     },
     {
       "date": "2026-11-30",
-      "contributionCount": 21,
+      "contributionCount": 66,
       "weekday": 1,
+      "weekIndex": 52
+    },
+    {
+      "date": "2026-12-01",
+      "contributionCount": 1,
+      "weekday": 2,
       "weekIndex": 52
     }
   ],
