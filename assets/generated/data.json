@@ -1,35 +1,29 @@
 {
-  "generatedAt": "2026-12-01T02:10:08.353Z",
+  "generatedAt": "2026-12-02T02:37:02.738Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-01T02:10:08.000Z",
-    "to": "2026-12-01T02:10:08.353Z"
+    "from": "2025-12-02T02:37:02.000Z",
+    "to": "2026-12-02T02:37:02.738Z"
   },
   "user": {
     "login": "Vasysik",
     "name": "Amadeus",
     "url": "https://github.com/Vasysik",
-    "repositories": 38,
+    "repositories": 39,
     "followers": 115
   },
   "totals": {
-    "contributions": 683,
-    "commits": 476,
-    "pullRequests": 29,
-    "issues": 12,
+    "contributions": 964,
+    "commits": 713,
+    "pullRequests": 59,
+    "issues": 25,
     "reviews": 2,
     "restricted": 145,
     "stars": 44,
     "forks": 37
   },
-  "divergence": "0.550521",
+  "divergence": "0.521474",
   "calendar": [
-    {
-      "date": "2025-12-01",
-      "contributionCount": 0,
-      "weekday": 1,
-      "weekIndex": 0
-    },
     {
       "date": "2025-12-02",
       "contributionCount": 0,
@@ -2216,8 +2210,14 @@
     },
     {
       "date": "2026-12-01",
-      "contributionCount": 1,
+      "contributionCount": 189,
       "weekday": 2,
+      "weekIndex": 52
+    },
+    {
+      "date": "2026-12-02",
+      "contributionCount": 93,
+      "weekday": 3,
       "weekIndex": 52
     }
   ],
@@ -2225,27 +2225,27 @@
     {
       "name": "Dart",
       "bytes": 2998656,
-      "percent": 59.68593515441104
+      "percent": 52.13489866083653
+    },
+    {
+      "name": "Python",
+      "bytes": 589972,
+      "percent": 10.257305417070532
     },
     {
       "name": "Kotlin",
       "bytes": 557470,
-      "percent": 11.096010436185251
+      "percent": 9.692222767952224
     },
     {
-      "name": "Python",
-      "bytes": 488774,
-      "percent": 9.728669533671786
-    },
-    {
-      "name": "Java",
-      "bytes": 283880,
-      "percent": 5.650412475333685
+      "name": "Rust",
+      "bytes": 452220,
+      "percent": 7.862336951088586
     },
     {
       "name": "JavaScript",
-      "bytes": 226967,
-      "percent": 4.517603100919615
+      "bytes": 360108,
+      "percent": 6.260869565217392
     }
   ],
   "repositories": [
