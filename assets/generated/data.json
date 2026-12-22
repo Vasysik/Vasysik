@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T00:39:02.425Z",
+  "generatedAt": "2026-12-22T23:09:35.759Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-22T00:39:02.000Z",
-    "to": "2026-12-22T00:39:02.425Z"
+    "from": "2025-12-22T23:09:35.000Z",
+    "to": "2026-12-22T23:09:35.759Z"
   },
   "user": {
     "login": "Vasysik",
@@ -19,10 +19,10 @@
     "issues": 26,
     "reviews": 2,
     "restricted": 145,
-    "stars": 44,
+    "stars": 45,
     "forks": 37
   },
-  "divergence": "1.075633",
+  "divergence": "0.671706",
   "calendar": [
     {
       "date": "2025-12-22",
@@ -2258,20 +2258,20 @@
       "language": "Python"
     },
     {
+      "name": "orex-ray",
+      "url": "https://github.com/Vasysik/orex-ray",
+      "description": "Cross-platform Xray client for Windows and Android with TUN VPN, system proxy, split tunneling, balancers, watchdog, diagnostics and secure profile storage.",
+      "stars": 4,
+      "forks": 0,
+      "language": "Dart"
+    },
+    {
       "name": "KeyCursor",
       "url": "https://github.com/Vasysik/KeyCursor",
       "description": "Turn Android hardware keys into a real mouse and touch cursor with 8-way movement, drag, scrolling, cursor customization, and landscape-aware controls.",
       "stars": 3,
       "forks": 1,
       "language": "Java"
-    },
-    {
-      "name": "orex-ray",
-      "url": "https://github.com/Vasysik/orex-ray",
-      "description": "Cross-platform Xray client for Windows and Android with TUN VPN, system proxy, split tunneling, balancers, watchdog, diagnostics and secure profile storage.",
-      "stars": 3,
-      "forks": 0,
-      "language": "Dart"
     }
   ]
 }
