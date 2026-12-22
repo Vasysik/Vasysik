@@ -1,35 +1,29 @@
 {
-  "generatedAt": "2026-12-21T05:43:29.314Z",
+  "generatedAt": "2026-12-22T00:39:02.425Z",
   "year": 2026,
   "range": {
-    "from": "2025-12-21T05:43:29.000Z",
-    "to": "2026-12-21T05:43:29.314Z"
+    "from": "2025-12-22T00:39:02.000Z",
+    "to": "2026-12-22T00:39:02.425Z"
   },
   "user": {
     "login": "Vasysik",
     "name": "Amadeus",
     "url": "https://github.com/Vasysik",
     "repositories": 39,
-    "followers": 117
+    "followers": 116
   },
   "totals": {
-    "contributions": 741,
-    "commits": 486,
-    "pullRequests": 65,
+    "contributions": 756,
+    "commits": 500,
+    "pullRequests": 66,
     "issues": 26,
     "reviews": 2,
     "restricted": 145,
-    "stars": 45,
+    "stars": 44,
     "forks": 37
   },
-  "divergence": "0.120655",
+  "divergence": "1.075633",
   "calendar": [
-    {
-      "date": "2025-12-21",
-      "contributionCount": 0,
-      "weekday": 0,
-      "weekIndex": 0
-    },
     {
       "date": "2025-12-22",
       "contributionCount": 0,
@@ -2210,42 +2204,48 @@
     },
     {
       "date": "2026-12-20",
-      "contributionCount": 0,
+      "contributionCount": 8,
       "weekday": 0,
       "weekIndex": 52
     },
     {
       "date": "2026-12-21",
-      "contributionCount": 0,
+      "contributionCount": 7,
       "weekday": 1,
+      "weekIndex": 52
+    },
+    {
+      "date": "2026-12-22",
+      "contributionCount": 0,
+      "weekday": 2,
       "weekIndex": 52
     }
   ],
   "languages": [
     {
       "name": "Dart",
-      "bytes": 3162476,
-      "percent": 53.03750841059678
+      "bytes": 3366598,
+      "percent": 54.59196430974836
     },
     {
       "name": "Python",
       "bytes": 609659,
-      "percent": 10.224518491237886
+      "percent": 9.886087489244893
     },
     {
       "name": "Kotlin",
       "bytes": 568453,
-      "percent": 9.533457572019193
+      "percent": 9.217900648598196
     },
     {
       "name": "Rust",
       "bytes": 452220,
-      "percent": 7.584127769962547
+      "percent": 7.333093556211464
     },
     {
       "name": "JavaScript",
       "bytes": 360108,
-      "percent": 6.039328386594297
+      "percent": 5.83942694781345
     }
   ],
   "repositories": [
@@ -2253,7 +2253,7 @@
       "name": "yt-dlp-host",
       "url": "https://github.com/Vasysik/yt-dlp-host",
       "description": "Self-hosted, Dockerized API for yt-dlp with async downloads, worker queues, quotas, JSON/SQLite storage and FFmpeg processing.",
-      "stars": 35,
+      "stars": 34,
       "forks": 36,
       "language": "Python"
     },
