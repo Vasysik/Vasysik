@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T06:26:05.507Z",
-  "year": 2026,
+  "generatedAt": "2027-01-01T06:58:02.514Z",
+  "year": 2027,
   "range": {
-    "from": "2025-12-31T06:26:05.000Z",
-    "to": "2026-12-31T06:26:05.507Z"
+    "from": "2026-01-01T06:58:02.000Z",
+    "to": "2027-01-01T06:58:02.514Z"
   },
   "user": {
     "login": "Vasysik",
@@ -22,14 +22,8 @@
     "stars": 45,
     "forks": 40
   },
-  "divergence": "0.247679",
+  "divergence": "1.262491",
   "calendar": [
-    {
-      "date": "2025-12-31",
-      "contributionCount": 0,
-      "weekday": 3,
-      "weekIndex": 0
-    },
     {
       "date": "2026-01-01",
       "contributionCount": 0,
@@ -2218,6 +2212,12 @@
       "date": "2026-12-31",
       "contributionCount": 0,
       "weekday": 4,
+      "weekIndex": 52
+    },
+    {
+      "date": "2027-01-01",
+      "contributionCount": 0,
+      "weekday": 5,
       "weekIndex": 52
     }
   ],
